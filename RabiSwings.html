@@ -1,0 +1,344 @@
+<script>
+var now = new Date();
+var start = new Date(now.getFullYear(), 0, 0);
+var diff = now - start;
+var oneDay = 1000 * 60 * 60 * 24;
+var day = Math.floor(diff / oneDay);
+var dayleft = 365 - day + 31 + 29 + 31 + 30 + 31 + 30 + 10;
+var dayspent = 365 - dayleft;
+
+document.write("<b style=color:red; font-size:50px; </b>")
+document.write("<b> "+dayleft+" DAYS LEFT TO LEAVE TCS. What have you studied today in DevOps or Cloud? Days Spent => "+dayspent+"</b>")
+document.write("<b style=" + "color:black;</b>")
+</script>
+
+
+<!DOCTYPE html>
+<html>
+  <head>
+  
+
+  <link rel="shortcut icon" type="image/x-icon" href="C:\\RABI\\stockAnalyzer\\Swing.ico" />
+
+    <title>Rabi'S-W-I-N-G-S</title>
+	<style>
+      div {
+        background-color: #1c87c9;
+        color: #d5dce8;
+        padding: 20px;
+      }
+      body {
+        background-color: lightgreen;
+      }
+      h1 {
+        font-size: 30px;
+      }
+      p {
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+  	<h2 id="section-head"></h2>
+	<h1><center>-:: <u>Rabi'S-W-I-N-G-S</u> ::-</center></h1>
+	<table style="width:95%;">
+      <tr>
+        <th>	
+		<div>
+		<p style="color:white;"><b><u>
+		BULL MARKET CREATES STUPID INVESTORS<br /> 
+		STUPID INVESTORS CREATE BEAR MARKET<br /> 
+		BEAR MARKET CREATES SMART INVESTORS<br /> 
+		SMART INVESTORS CREATE BULL MARKET<br /> 
+		<br /> 
+		TRADING IS LIKE FISHING OR WILDLIFE PHOTOGRAPGY - YOU NEED GREAT PATIENCE TO SPOT An OPPORTUNITY !
+		BE HUMBLE & GROUND LIKE A POOR HONEST PERSON !
+		<br /> 
+		HERE IS NOTHING RIGHT OR WRONG.<br /> 
+		IT'S A GAME OF PROBABILITY, DONT LOOK FOR CERTAINTY OR PERFECTION !</u><br />
+		TREAT IT LIKE WEATHER FORECASTING ! <br/>
+		<p style="color:black;"><b>
+		WHILE IN TRADING<br/>
+		SOMEONE WINS AND SOMEONE LOOSES.<br/> 
+		ANYONE IS MORE SUCCESSFUL WHEN WINS HAPPEN MORE THAN LOSSES. <br />
+		TAKE RIGHT AND INFORMED DECISIONS, MAKE LESS MISTAKES.<br />
+		KEEP POSTION SIZING LESS, KEEP SOME BACKUP MONEY.<br />
+		EVEN YOU LOSE, KEEP MONEY TO PLAY AGAIN - THERE IS NO MONEY, THERE IS NO PLAY !<br/>
+		<p style="color:darkred;"><b>
+		!!!REMEMBER, IT'S CRIME IF YOU HAVEN'T SET STOPLOSS !!!<br/>
+		<p style="color:black;"><b>
+		MAKE A TRADING SYSTEM WHICH WORKS FOR YOU.<br />
+		OBJECTIVE IS NOT TO WIN ALL TRADES BUT TO WIN MORE THAN LOSSES.<br /> 
+		MAKE YOUR PROBABITY HIGH i.e. HIT RATIO (WIN/LOSS) STRONGER. <br />
+		MAKE USE OF INFORMATION - KNOWLEDGE HELPS TO MAKE YOURSELF BETTER.<br /> 
+		NOT TOO MUCH GREED NOT TOO MUCH FEAR. <br />
+		"LEARN , EARN & Again LEARN" .......... REMAIN AS LEARNER ALWAYS ! ITS A PLACE OF REGRET BUT MAKE TARGET IS NOT TO REGRET<br/>
+		KEEP PATIENCE - PATIENCE IS THE KEY FOR SUCCESS IN TRADING. <br/>
+		LEARN FROM WINS (GIVES STRENGTH TO YOUR CONVICTION)<br/>
+		LEARN FROM LOSSES (REMOVES IMPURITY FROM YOUR ANALYSIS - KEEPS YOU GROUNDED, MAKES YOU CONFIDENT FOR NEXTTIME)<br/>
+		!!! HAPPY TRADING !!! </b><br />
+		<br/>
+		<p style="color:darkred;"><u>EARNING MONEY IS NOT EASY. IF YOU'VE EARNED IT, DON'T LOSE IT !</u></p>
+		</p>
+    	</div>
+		</th>
+        <th>
+		DEVOPS:<a href="file:///C:/RABI/stockAnalyzer/devopsweb/k8s/k8scontents.html" target="_blank">K8s </a><br/>
+		<a href="file:///C:\RABI\aws\AWS_Top80_Services.html" target="_blank">AWS-CSA</a><br/>
+		<a href="file:///C:\RABI\aws\AWS_Services_Specific.html" target="_blank">AWS(Specific Services)</a><br/>
+		<img src="C:\\RABI\\stockAnalyzer\\KodaiKanal.jpg" alt="Aleq" width="450" height="350"/><br/>
+		Copyright: This site is created by RABISANKAR MANNA.<br/>Email: rabi_sankar@rediffmail.com<br />
+		</th>
+      </tr>
+    </table>
+	<h2>CONTENTS </h2>
+	<table style="width:60%;">
+	<tr>
+		<td><a href="#section-1">Price Structure</a></td>
+		<td><a href="#section-5">Stock Analysis</a><a href="file:///C:/RABI/stockAnalyzer/datafile/RabiSwings_StockData.html" target="_blank"> REPORT</a></td>
+		<td><a href="#section-9">YouTube Videos</a></td>
+		<td><a href="#section-13">Learning From Mistakes</a></td>
+	</tr>
+	<tr>
+		<td><a href="#section-2">Price Candlesticks</a></td>
+		<td><a href="#section-6">Philosophy of Market</a></td>
+		<td><a href="#section-10">Blogs/Reference</a></td>
+		<td><a href="#section-14">Avoid Fake Breakouts</a></td>
+	</tr>
+	<tr>
+		<td><a href="#section-3">Stock Screening</a></td>
+		<td><a href="#section-7">Trading & Banking</a></td>
+		<td><a href="#section-11">Domestic URLs</a></td>
+		<td><a href="#section-15">Enter The Trade BUY</a></td>
+	</tr>
+	<tr>
+		<td><a href="#section-4">Trend Analysis</a></td>
+		<td><a href="#section-8">Analysis Websites</a></td>
+		<td><a href="#section-12">Investment/Insurance</a></td>
+	</tr>
+	</table>
+
+    <h2 id="section-1">Price Structure [O,C,H,L] </h2>
+    <p>
+		<a>Price has 4 basic values on a given timeframe [example: 1m, 5m, 15m, 1H, 4H, 1D, 1W, 1M] :-</a><br />
+		OPEN : Price Starts<br />
+		CLOSE: Price Ends<br />
+		HIGH:  Price Maximum Reached<br />
+		LOW:   Price Minimum Reached<br />
+		Go to <a href="#section-head">TOP.</a>
+    </p>
+    <h2 id="section-2">Price Candlesticks</h2>
+    <p>
+		<a>Price can be represented as Candlestick on a given timeframe. Each Candle has its own meaning :-</a><br />
+		BLUE/GREEEN: Bulls stronger [Price ended with increase]<br />
+		RED/BLACK: Bears stronger [Price ended with decrease]<br />
+		SOLID BODY : Decisive (RED means Bears aggresive, GREEN means Bulls aggresive) Large body:Increase of strength/momentum and range of price moved. <br />
+		LENGTH OF WICKS: Fights happened between Bears and Bulls (Upper Wick means Sell pressure at end, Lower wick means Buy presure at end). Indecision <br />
+		LONG BODY:  Bears or Bulls have dominated all the time and range expanded<br />
+		SHORT BODY:   Close fight between Bears and Bulls - Range is small (Less Volume means less participation)<br />
+		LONG BODY vs Short Wicks:  Either Bears or Bulls have dominated all the time and range expanded, good for being engaged in the direction of trend. <br />
+		SHORT BODY vs LONG Wicks:  Higher volatility<br />
+		SHORT BODY:   Close fight between Bears and Bulls - Range is small (Less Volume means less participation)<br />	
+		CANDLE POSITION: Candle with long wicks in the middle of trend indcates indecision. <br/>
+		BODY POSITION: If body formed above than middle(halfway)=>Bullish, If body formed below than middle(halfway)=>Bearish [ both cases: color is not important ] <br/>
+		LONG PINBAR: Reversal of trend direction <br/>
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+    <h2 id="section-3">Screening (INACTIVE => SELECTIVE => ACTIVE  ---> X REACTIVE)</h2>
+    <p>
+		<a>Stocks to consider for Trading :-</a><br />
+		FUNDAMENTAL : Strong  [Business must be solid with P/BV, EPS and Other fundamental rations] <br />
+		VOLUME: Moderate to High [High volume means - Not to worry about whether someone would be interested to buy/sell at the time you decide to buy/sell] <br />
+		MOMEMTUM:  Good to High [A moving stock is more interesting to play with than a non-moving - Are the move consistent or news/event based ?] <br />
+		ACTIVE: Moderate to High [Volume movement indicates people are interested to buy/sell - Pupular stocks come into this category] <br />
+		VOLATILITY:   Less is better [Price determined by news/events/inside-story/brokerage/promotion etc ? Stable stock does not fluctuate much] <br />
+		DURABILITY: Good or Longer [Indicated good and consistent financial performance: stable revenues, profits, cash flows and low debt] <br />
+		TIMEFRAME: Do a multitimeframe analysis - Higher timeframe indicates where the trend is moving (because combining smaller TF candles consolidates direction) <br/>
+		PRICE: Dont get into too cheap or too expensive, select a moderate range like 500 - 3000 INR range. <br />
+		SECTOR: Select stocks from trending sectors. <br />
+		VALUATION: High Expected [More valuation means high business/financial edge] <br />
+		<b>Stocks with a high valuation score (top 20 percentile) are companies whose business and financial advantages have not yet been priced into their share price.</b><br />
+		These companies typically have strong earnings but are currently flying under the radar, and Trendlyne’s valuation score helps shine a spotlight on these companies.<br />
+
+		<b>Firms with a low valuation score (bottom 20 percentile) are expensive stocks that have good broker coverage and already have their strengths priced in.</b><br />
+		They are popular but pricey. If you are buying them now it would be for a steep price tag: valuation scores help you identify that.<br />
+		
+		VIJAY KEDIA => 1) BET ON ATHELETE WHO HAS STAMINA 2) LUXURY BECOMES NECESSITY 3) <br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+    <h2 id="section-4">Trend Analysis</h2>
+    <p>
+		<a>Trend indicates where the price is moving for a given stock, Go with the Trend must be followed :- </a><br />
+		UPTREND: Bulls stronger and continues for few sessions [Price ends with increase] Higher Highs and Higher Lows happen in the chart<br />
+		DOWNTREND: Bears stronger and continues for few sessions [Price ends with decrease] Lower Highs and Lower Lows happen in the chart<br />
+		SIDEWAYS : Indecisive (Bears and Bulls are in constant fight, Price Range is small / narrow): Highs and Lows are range bound mostly<br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+
+    <h2 id="section-5">Stock+Sector Analysis</h2>
+    <p>
+		<a>Strategies to enter into a potential stock (using Sreening) for price move :-</a><br />
+		Market Sentiment: SGX Nifty, Asian Market - Are we updated on latest development ? <br />
+		Higher Timeframe Bullish : Indicates stock in uptrend<br />
+		Sector Alignment: Is the Market, Sector also in uptrend ? Review in a Chart <br />
+		Price Action & Candle Pattern: Follow DOW Theory ot HH & HL
+		Support & Resistance : Mark S/R from higher timeframe and set a comfortable S/R <br />
+		Trendline: Draw horrizontal levels and/or Dynamic trendline to understand price move patterns. !!! CONFLUENCE IS THE TECHNIQUE !!!
+		Consider higher+lower multi-timeframe chart: Is it squeezing or rangebound to coming downwards as triange pattern ?<br />
+		Observe recent negative trend in shorter timeframe : Volume diminishing? Being Active no more ? Moving Average twisting/downwards ? sideways movement ? <br />
+		Sizing: DONT play as per wish. only 5-10% of Trading amount. Start with 10% of Allocated money. [ DONT GO BY COUNT BUT GO BY AMT OF MONEY TO INVEST ] <br />
+		STOPLOSS: If not set, set it HARD. No excuse !!! (MOST IMPORTANT POINT IN TRADING) <br />
+		Backup Plan: As long as you have money to survive yourself, you have no worrry or stress. Stress kills a trader and enables to take a bad trade. <br />
+		Zone Action: Buy in Support Zone, Sell in Resistance Zone, Add/Top-up in Retrace Zone <br />
+		Indicators: 4MA[20,50,100,200], RSI, Stochastic, BB, Hilega-Milega, RS-Nifty, Supertrend <br />
+		Recommendation from Analysts : Use trusted/Proven sources of Advisors<br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>  
+    <h2 id="section-6">Philosophy of Market</h2>
+    <p>
+		1. Think Market like Sea/Ocean which has plenty of waves and enormous amount of resources to enjoy with. Anyone can explore and extract as much as he wants. <br />
+		2. Sea has tremoundous stength like tides which can move a heavy ship like Titanic. We as a small or big trader are nothing in comparison to the SEA. <br />
+		3. Follow Market and consider it as a BIG powershouse like SEA. Stay with it, observe and learn from it. <br />
+		4. On a normal day, do all sorts of water-play in the sea and enjoy wave rives as long as you are comfortable(ie you know how to swim/surf). It's pleasant, isn't it? <br/>
+		5. If you ride a boat or steamer, even you can go little more deeper into the SEA. That's trilling, but be careful also. <br />
+		6. Rafting is a pleasure when you know what to do and when (you hav technique and equipments). That's a skill - acquire it by engaging into the play. <br />
+		7. Wave will be there always - no ooprtunity in gone ! choose right weather to get into the Sea. Storm/Winter is not the time when you will enjoy the water play. <br />
+		8. No need to prove to others that you can do the play. It will come automatically from when you enjoy and love the game. <br />
+		9. Tell your friends or family that you are into the SEA. If anything happens they will ave you ! <br />
+		10.IF YOU THINK YOU HAVE DONE SOME MISTAKE, COME OUT EARLY !!! DONT KEEP EGO OR DONT WISH THAT SOME MIRACLE WILL HAPPEN. LEAVE MARKET AND SAVE YOURSELF !!! <br />
+		Go to <a href="#section-head">TOP.</a>
+	</p> 
+	
+    <h2 id="section-7">Trading & Banking</h2>
+    <p>
+		<a href="https://kite.zerodha.com/?next=%2Fdashboard" target="_blank">Zerodha kite </a><br />
+		<a href="https://secure.icicidirect.com/customer/login" target="_blank">ICICIDirect.com </a><br />
+		<a href="https://www.icicibank.com/personal-banking/insta-banking/internet-banking" target="_blank">ICICIBank Online </a><br />
+		<a href="https://www.unionbankofindia.co.in/english/home.aspx" target="_blank">UnionBank Online </a><br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>	
+	
+    <h2 id="section-8">Analysis Websites</h2>
+    <p>
+		<a href="https://in.tradingview.com/chart/K4SkKJa5/" target="_blank">TradingView.com </a><br />
+		<a href="https://www.nseindia.com/market-data/live-market-indices" target="_blank">NSE Live Index </a><br />
+		<a href="https://www.msn.com/en-in/money" target="_blank">MSN Money </a><br />
+		<a href="https://www.topstockresearch.com/" target="_blank">topstockresearch.com </a><br />
+		<a href="https://www.moneycontrol.com/markets/global-indices/" target="_blank">MoneyControl.com <br />
+		<a href="https://www.investing.com/markets/india" target="_blank">Investing.com </a> <br />
+		<a href="https://trendlyne.com/portfolio/show/Watchlist/231343/" target="_blank">TrendLyne Watchlist</a><br />
+		<a href="https://economictimes.indiatimes.com/markets" target="_blank">economictimes markets</a><br />
+		<a href="https://www.youtube.com/watch?v=IBUaKhIXoJY" target="_blank">Weekly/Daily Stock Analysis</a>[Trading Geeks]<br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+	
+	<h2 id="section-9">YouTube Videos</h2>	
+	<p>
+		Bharat Jhunjhunwala<br />
+		<a href="https://www.youtube.com/watch?v=OiJjKUjTs34" target="_blank">Trading Geeks Chart Reading/Entry</a><br />
+		<a href="https://www.youtube.com/@TheChartistt" target="_blank">The Chartistt </a><br />
+		<a href="https://www.youtube.com/@Aliakbar-me1nk" target="_blank">Candlestick Math </a>[Aliakbar]<br />
+		
+		PriceAction<br />
+		<a href="https://www.youtube.com/playlist?list=PLyd4Df2LaYjerEot2YCxfx_z7_UfqTV3D" target="_blank">SANGAM Strategies </a>[Profitsinflows]<br/>
+		<a href="https://www.youtube.com/watch?v=4a1yEecqVo4" target="_blank">Chart Reading </a>[Trading Geeks]<br/>
+		<a href="https://www.youtube.com/watch?v=0jfFtOFfhnk&list=PLvwA4T4L67z4690FlWXWGIF6xmE_BINnv" target="_blank">Trap Trading/SL Hunting </a>[Trading Geeks] <-- Good Guy <br/>
+		<a href="https://www.youtube.com/watch?v=YZ8paggKbHo" target="_blank"> BUY/SELL Psycho</a> [Stock Learners] Check it <br />
+		<a href="https://www.youtube.com/watch?v=jkqLGdA8-v0&list=PLqgBlVu5SgBrzCPrwZjHJyjHwxqkWeaSg&index=44" target="_blank">disciplined trade Psycho</a> [Stock Learners] Check it <br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+	
+	<h2 id="section-10">Blogs/Reference</h2>	
+	<p>
+		<a href="https://chartink.com/screener/sangam-on-every-time-frames" target="_blank">SANGAM </a><br />
+		<a href="https://chartink.com/screener/near-breakout" target="_blank">Near Breakout Strategy </a><br/>
+		Psychology<br />
+		PriceAction<br />
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+
+	<h2 id="section-11">Domestic URLs</h2>	
+	<p>
+		<a href="" target="_blank">URL </a><br />
+		SVPS
+		ACT Broadband
+		Bescom
+		WEB Whatsapp
+		GMail
+		Rediffmail
+		Docker
+		GitHub
+		AWSConsole
+		JioMart
+		IncomeTax India
+		Mediassist TCS
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+		
+	<h2 id="section-12">Investment/Insurance</h2>	
+	<p>
+		<a href="" target="_blank">Site </a><br/>
+		Prulife
+		LICIndia
+		EPFO
+		EPFO MemberSite
+		Aadhar
+		NPS
+		IBM Stockplanet
+		MassMutual
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+
+	
+	<h2 id="section-13">Learning From Mistakes</h2>	
+	<p>
+	    1. Do weekend/Pre-market stock chart analysis and select stocks to play. Decide and keep it in Website.<br/>
+		2. Preserve the capital. Keep 50% money at any point in time as unallocated. Money there, Game there. <br/>
+		3. If your sizing is less, you will feel less urge to leave the market. And vice versa. So, keep pyramiding a winning trade.<br/>
+		4. Have to checked the chart and candlestick behavior ? Time frame and buying zone decided from Support zone ? <br/>
+		5. Decide Stoploss(SL) and Target(T) and Size(S: how many stocks) before entering the trade. [ MUST ] <br />
+		6. Never buy exactly at Support, Never Sell exactly at Resistance. Check Confirmation candle near S/R, wait and take action.(Dont expose to SL Hunting) <br/>
+	    7. Buy 1 out of 10(desired) near buying zone. If wrong, watch it, Take appropriate trend direction. If correct, add more gradually.<br/>
+		8. Move Stoploss as price moves (Trail). Cut a bad trade using stoploss and follow a good trade.<br/>
+		9. Use Price Action Candle interpretation, Check volume, Check RSI, Check Volatility thru BB, Follow MACD crossover, Fast MA crossing above slow MA, Divergence check <br/>
+		10. WIPRO: Dont Average unless it makes a breakout from bottom. Its a bad performer. <br/>
+		11. HINDZINC/TATAMOTORS: Check volume strength, Dont try to catch a rocket.<br/>
+		12. TCS: Costly, wait until it stabilizes.  <br/>
+		13. ZYDUSLIFE: Buy Less if pattern of move is not known. <br/>
+		14. MTAR/MPHASIS: Dont buy unknown stocks <br/>
+		15. PATIENCE: 1)Keeping money 2)Filter bad stocks 3)practice chart read 4)ride a stock/Trail SL 5)Cut SL for wrong trade 6)Low Initial Sizing 7)Avoid overtrade <br/>
+		16. <a href="https://www.azquotes.com/quote/930146" target="_blank">If you don’t stay with your winners, you are not going to be able to pay for the losers.</a><br/>
+		17. Buy more early then subsequent add low after saved from SL Hunt. Buy less and increase gradually if want to average.<br/> 
+		18. If nifty corrects, buy at support levels, if breaks out , but stocks nearing resistance breakout. <br/>
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+	
+	<h2 id="section-14">Avoid Fake Breakouts</h2>	
+	<p>
+	    1. Dont chase parabolic moves ie No traceback/retracement in the move.<br/> 
+		2. Always buy breakout after a consolidation/distribution.<br/> 
+		3. Trade with volume confirmation at the time of breakout(8-10 times than vol at consolidation.<br/> 
+		4. Always wait for candle closing confirmation in D Timeframe.<br/> 
+		5. Buy at retrace to resistance (acting as support) when price crosses the recent swing high.<br/> 
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+
+	
+	<h2 id="section-15">EnterTheTrade BUY</h2>	
+	<p>
+		1. Check Recommendation: Buy at Support of the timeframe. Avoid at price closer to Resistance.<br/>
+		2. Check Indicator: RSI must be at either oversold zone cross-up(20/30line) point or 50-line crosss-up.<br/>
+		3. Check Indicator: MACD Blue crossover. Histogram green on upside the zero line.<br/>
+		4. Check Indicator: Bollinger Band low line to upwards. or Midline to upwards. Check the BB spread to understand volatility.<br/>
+		5. Check Indicator: SMA20 line cross-over from SMA50. And Price over SMA20 line.<br/>
+		6. Check PriceAction: Green Candle closes previous Candle. Do Candlestick MATH.<br/>
+		7. Check Indicator: ATR to set the stoploss. Low Volatility => Tight SL, High Valtility => High SL.<br/>
+		8. Check Volume Support: Is Volume increased by OBV. <br/>
+		9. Check divergence: Stochastic - please check no divergence.<br/>
+		10.Check sizing: Buy 25% of decided stock count from the allocated fund for the stock.(No Greed, No FOMO)<br/>
+		11.<a href="https://tradingstrategyguides.com/best-combination-of-technical-indicators/" target="_blank">Multiple Indicator Strategy during trading</a><br/> 
+		Go to <a href="#section-head">TOP.</a>
+	</p>
+	
+  </body>
+</html>
